@@ -1,0 +1,6 @@
+python-dotenv
+requests
+gTTS
+moviepy==1.0.3
+Pillow
+groq
